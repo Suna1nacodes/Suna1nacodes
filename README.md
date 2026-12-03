@@ -2,7 +2,7 @@
 
 I'm curious about how things work, from the circuits inside a device to the code that brings it to life. I love both **hardware and software**, and I'm happiest right where the two meet.
 
-Hackathons are my cardio. 🏃‍♀️ There's something about a deadline, a blank page and a room full of ideas that makes me want to build. I enjoy the fast pace, the chaos, and that moment when something finally works after hours of staring at it.
+Hackathons are my cardio.  There's something about a deadline, a blank page and a room full of ideas that makes me want to build. I enjoy the fast pace, the chaos, and that moment when something finally works after hours of staring at it.
 
 ##  Currently
 - Taking part in hackathons and learning from every one
@@ -28,7 +28,5 @@ I like to start small, test early and improve step by step. I believe a working 
 - Caffeine is a core part of my toolchain 
 - A bug that disappears on its own makes me more nervous than one that stays
 
-## 💭Something I believe
+## Something I believe
 Every project teaches something, even the ones that don't work.
-- ⚡ Fun fact: ...
--->
