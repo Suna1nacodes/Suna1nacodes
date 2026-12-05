@@ -1,4 +1,4 @@
-                                            #Hi, I'm Sunaina 
+ #Hi, I'm Sunaina 
 
 I'm curious about how things work, from the circuits inside a device to the code that brings it to life. I love both **hardware and software**, and I'm happiest right where the two meet.
 
